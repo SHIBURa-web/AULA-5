@@ -1,0 +1,13 @@
+ul li{
+    color: tomato;
+}
+
+ul .fruta{
+    color: yellow;
+}
+
+.imagen img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+}

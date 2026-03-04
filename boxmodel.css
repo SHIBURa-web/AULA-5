@@ -1,0 +1,24 @@
+.caixa {
+    background-color: tomato;
+    border: solid 5px yellow;
+    padding-left: 10px;
+    padding-right: 50px;
+    padding-top: 150px;
+    padding-bottom: 80px;
+    /*padding: 150px 50px 80px 10px;*/
+    /*margin: 50px 80px 930px 1000px;*/
+}
+
+.container {
+    background-color: orange;
+    text-align: center;
+    width: 50%;
+    padding: 100px;
+    margin: 0 auto;
+    /*para centralizar elementos, use width:50% e 
+    margin 0 auto*/
+}
+
+.jo{
+    border: solid 5px blue;
+}
